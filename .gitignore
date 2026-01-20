@@ -1,0 +1,16 @@
+# LV folder (laboratorijske vježbe)
+LV/
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~

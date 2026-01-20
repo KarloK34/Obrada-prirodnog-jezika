@@ -1,0 +1,40 @@
+name: voicebrief
+description: VoiceBrief - Mobilna aplikacija za snimanje govora i NLP analizu
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Audio recording
+  record: ^6.1.1
+  
+  # HTTP komunikacija
+  http: ^1.1.0
+  http_parser: ^4.0.2
+  
+  # Dozvole za mikrofon
+  permission_handler: ^12.0.1
+  
+  # Path utilities
+  path_provider: ^2.1.1
+  path: ^1.8.3
+  
+  # Material Design
+  cupertino_icons: ^1.0.2
+  
+  # State management
+  flutter_bloc: ^9.1.1
+  equatable: ^2.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
